@@ -126,4 +126,4 @@ python3 dalton_cam.py
 
 ---
 
-*Développé par Shaima DEROUICH - Projet VM-0verride*
+*Développé par Shaïma - Projet VM-0verride*
