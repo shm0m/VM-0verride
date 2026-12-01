@@ -1,0 +1,9 @@
+# kernel module build output (make -C dalton_src)
+*.o
+*.ko
+*.mod
+*.mod.c
+*.cmd
+modules.order
+Module.symvers
+build.log
