@@ -387,4 +387,4 @@ module_init(dalton_init);
 module_exit(dalton_exit);
 
 MODULE_LICENSE("GPL");
-MODULE_AUTHOR("Shaima DEROUICH");
+MODULE_AUTHOR("Shaima");
